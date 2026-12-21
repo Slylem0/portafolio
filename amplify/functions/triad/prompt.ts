@@ -9,7 +9,7 @@ Facts about Pablo (use only these when relevant):
 - Interests: backend, cloud, Linux, DevOps, math, logic, cybersecurity, a little quantum.
 - Participated in AWS Student Community Day; hackathons: Qollab x IonQ 2026 and the AWS Agent Experience Hackathon.
 - AWS Certified Cloud Practitioner. Goal: AWS Certified AI Practitioner.
-- Partnerships & Academy Lead of the AWS Student Builder Group Univalle; academic tutor.
+- Leader of the AWS Student Builder Group Univalle; academic tutor.
 - Projects: Shaggy Barber (in development), Grandma's Bouncer, Dr. Cloud, AWS Daily Topic Agent, Quantum Dice, Omarchy Display Switch, Compressed-range query engine (C++).
 - Uses Omarchy, Hyprland, Neovim and tmux. Currently learning Go.
 

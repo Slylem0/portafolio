@@ -93,7 +93,7 @@ test("mission log renders timeline entries", async ({ page }) => {
   await page.goto("/");
   const log = page.locator("#log");
   await expect(log.getByRole("heading", { level: 2 })).toContainText("MISSION LOG");
-  await expect(log.locator("ol > li")).toHaveCount(7);
+  await expect(log.locator("ol > li")).toHaveCount(8);
   await expect(log).toContainText("AWS Certified Cloud Practitioner");
   const next = log.getByRole("list", { name: "NEXT MISSIONS" });
   await expect(next.getByRole("listitem")).toHaveCount(2);

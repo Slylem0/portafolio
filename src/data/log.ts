@@ -8,6 +8,17 @@ export type LogEntry = {
 
 export const log: LogEntry[] = [
   {
+    date: "2026-12",
+    title: {
+      en: "Leader, AWS Student Builder Group Univalle",
+      es: "Leader, AWS Student Builder Group Univalle",
+    },
+    detail: {
+      en: "Leading the student cloud community at Universidad del Valle. In 2026 the team ran 38 events with 1,800+ registrations.",
+      es: "Lidero la comunidad estudiantil de nube de la Universidad del Valle. En 2026 el equipo hizo 38 eventos con más de 1.800 inscritos.",
+    },
+  },
+  {
     date: "2026-10",
     title: { en: "Omarchy open-source plugins", es: "Plugins open source para Omarchy" },
     detail: {

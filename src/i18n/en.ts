@@ -34,7 +34,7 @@ export const en = {
     title: "EPISODE 01: THE BUILDER FROM BUGA",
     story: [
       "I am a Systems Engineering student at Universidad del Valle, writing code from Buga, Colombia. I like the parts of software nobody sees: backends, cloud, Linux, DevOps, and the math and logic underneath.",
-      "I hold the AWS Certified Cloud Practitioner credential and lead partnerships and academy for the AWS Student Builder Group at Univalle. I also tutor programming and ship hackathon projects, from AI guardrails to quantum randomness.",
+      "I hold the AWS Certified Cloud Practitioner credential and lead the AWS Student Builder Group at Univalle. I also tutor programming and ship hackathon projects, from AI guardrails to quantum randomness.",
       "I live in the terminal on Omarchy and Hyprland, and I am currently learning Go.",
     ],
     dossier: "PILOT DOSSIER",

@@ -36,7 +36,7 @@ export const es: Dict = {
     title: "EPISODIO 01: EL CONSTRUCTOR DE BUGA",
     story: [
       "Soy estudiante de Ingeniería de Sistemas en la Universidad del Valle y programo desde Buga, Colombia. Me gustan las partes del software que nadie ve: backend, nube, Linux, DevOps y las matemáticas y la lógica de fondo.",
-      "Tengo la certificación AWS Certified Cloud Practitioner y lidero alianzas y academia en el AWS Student Builder Group de Univalle. También doy monitorías de programación y construyo proyectos de hackathon, desde guardrails de IA hasta aleatoriedad cuántica.",
+      "Tengo la certificación AWS Certified Cloud Practitioner y soy el Leader del AWS Student Builder Group de Univalle. También doy monitorías de programación y construyo proyectos de hackathon, desde guardrails de IA hasta aleatoriedad cuántica.",
       "Vivo en la terminal con Omarchy y Hyprland, y ahora estoy aprendiendo Go.",
     ],
     dossier: "EXPEDIENTE DEL PILOTO",
