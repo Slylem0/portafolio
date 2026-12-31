@@ -1,6 +1,6 @@
 # SEE YOU SPACE BUILDER
 
-**Live:** https://main.dx1vkp1smlyu7.amplifyapp.com
+**Live:** https://pablonicolasmarin.amplify.app
 
 ![Omarchy Mode demo: boot, the terminal drawing the AWS stack, TRIAD answering live from Amazon Bedrock, and the A.T. Field](docs/demo.gif)
 

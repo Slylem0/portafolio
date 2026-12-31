@@ -1,0 +1,10 @@
+{
+  // Amplify Gen 3 app that serves the short URL. The TRIAD backend still lives in the
+  // Gen 2 app (amplify/, amplify.yml); PUBLIC_TRIAD_URL points the build at it.
+  "name": "pablonicolasmarin",
+  "deploy": {
+    "install": "npm ci",
+    "build": "npm run build",
+    "output_directory": "dist"
+  }
+}

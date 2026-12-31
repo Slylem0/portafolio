@@ -52,6 +52,7 @@ const url = fn.addFunctionUrl({
   authType: FunctionUrlAuthType.NONE,
   cors: {
     allowedOrigins: [
+      "https://pablonicolasmarin.amplify.app",
       "https://main.dx1vkp1smlyu7.amplifyapp.com",
       "http://localhost:4321",
       "http://127.0.0.1:4400",
